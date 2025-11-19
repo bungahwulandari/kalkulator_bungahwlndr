@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/bgColor">
+
+    <!-- DISPLAY -->
+    <TextView
+        android:id="@+id/tvHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="18sp"
+        android:textColor="@color/textSecondary"
+        android:padding="10dp"
+        android:gravity="end" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:text="0"
+        android:textSize="40sp"
+        android:gravity="end|center_vertical"
+        android:textColor="@color/textPrimary"
+        android:padding="20dp"
+        android:background="@color/displayBg"
+        android:elevation="8dp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- BUTTON GRID -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:rowCount="5"
+        android:columnCount="4"
+        android:useDefaultMargins="true">
+
+        <!-- BARIS 1 -->
+        <Button android:id="@+id/btnPercent" android:text="%"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+
+        <Button android:id="@+id/btnBackspace" android:text="⌫"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+
+        <Button android:id="@+id/btnClear" android:text="C"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+
+        <Button android:id="@+id/btnDivide" android:text="÷"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+
+        <!-- BARIS 2 -->
+        <Button android:id="@+id/btn7" android:text="7"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+        <Button android:id="@+id/btn8" android:text="8"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+        <Button android:id="@+id/btn9" android:text="9"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+        <Button android:id="@+id/btnMultiply" android:text="×"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+
+        <!-- BARIS 3 -->
+        <Button android:id="@+id/btn4" android:text="4"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+        <Button android:id="@+id/btn5" android:text="5"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+        <Button android:id="@+id/btn6" android:text="6"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+        <Button android:id="@+id/btnMinus" android:text="−"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+
+        <!-- BARIS 4 -->
+        <Button android:id="@+id/btn1" android:text="1"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+        <Button android:id="@+id/btn2" android:text="2"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+        <Button android:id="@+id/btn3" android:text="3"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+        <Button android:id="@+id/btnPlus" android:text="+"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+
+        <!-- BARIS 5 (0 . = + SPACER) -->
+        <Button android:id="@+id/btn0" android:text="0"
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+
+        <Button android:id="@+id/btnDot" android:text="."
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+
+        <Button android:id="@+id/btnEqual" android:text="="
+            android:backgroundTint="@color/buttonBg" android:textColor="@color/buttonText"/>
+
+        <!-- SPACER BIAR BARIS GENAP 4 KOLOM -->
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="invisible" />
+    </GridLayout>
+
+</LinearLayout>

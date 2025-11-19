@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Style tombol angka -->
+    <style name="CalcBtnNumber">
+        <item name="android:background">#FFFFFF</item>
+        <item name="android:textColor">#4A148C</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">80dp</item>
+    </style>
+
+    <!-- Style tombol ungu muda -->
+    <style name="CalcBtnPurple">
+        <item name="android:background">#E1BEE7</item>
+        <item name="android:textColor">#4A148C</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">80dp</item>
+    </style>
+
+    <!-- Style tombol operator (+, -, ×, ÷) -->
+    <style name="CalcBtnAccent">
+        <item name="android:background">#7E57C2</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">80dp</item>
+    </style>
+
+    <!-- Style tombol "=" -->
+    <style name="CalcBtnEquals">
+        <item name="android:background">#4A148C</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">80dp</item>
+    </style>
+
+</resources>
+    </resources>
